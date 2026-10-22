@@ -4,6 +4,7 @@
     <author>ForceOutfitChange Mod Team</author>
     <supportedVersions>
         <li>1.6</li>
+        <li>1.7</li>
     </supportedVersions>
     <packageId>ForceOutfitChange.ForceOutfitChange</packageId>
     <description>Adds a button to the Assign tab that allows you to force colonists to immediately change their outfit to match their assigned apparel policy.
